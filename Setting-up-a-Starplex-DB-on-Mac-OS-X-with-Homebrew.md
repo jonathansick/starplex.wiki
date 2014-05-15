@@ -9,6 +9,12 @@ brew update
 brew install postgres postgis
 ```
 
+To avoid the GDAL dependency, you could alternatively run
+
+```
+brew install postgis --without-gdal
+```
+
 ## Configure Postgres
 
 First initialize the database cluster. Start by choosing where to store the database on disk,
